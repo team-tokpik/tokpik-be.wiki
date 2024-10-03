@@ -1,0 +1,21 @@
+## RETS API Design Rule
+| 규칙 | 적합 예시 | 부적합 예시 | 설명 |
+|------|----------|------------|------|
+| URL은 /로 끝나지 않게 한다 | `http://api.example.com/users` | `http://api.example.com/users/` | 마지막 슬래시는 불필요하며 일관성을 해친다 |
+| 단어 구분은 -를 사용한다 | `http://api.example.com/talk-topics` | `http://api.example.com/talk_topics` | 하이픈이 URL에서 가장 가독성이 좋다 |
+| 소문자를 사용한다 | `http://api.example.com/user-profiles` | `http://api.example.com/User-Profiles` | 대소문자 구분으로 인한 혼란을 방지한다 |
+| 동사 사용을 피한다 | `POST /articles` | `POST /addArticle` | HTTP 메서드가 동작을 나타내므로 URL에는 리소스만 표현한다. (예외 존재) |
+| 파일 확장자를 URL에 포함하지 않는다 | `GET /users/123/profile  Accept: image/png` | `GET /users/123/profile.png` | 확장자 대신 Accept 헤더를 사용한다 |
+| 복수형 명사를 사용한다 | `GET /articles` | `GET /article` | 일관성을 위해 리소스 컬렉션은 복수형을 사용한다 |
+| 검색, 정렬, 필터링은 쿼리 파라미터로 구현한다 | `GET /articles?sort=date&filter=published` | `GET /articles/sort/date/filter/published` | URL 구조를 단순하게 유지하고 유연성을 제공한다 |
+| CRUD 함수명을 사용하지 않는다 | `POST /articles` | `POST /articles/create` | HTTP 메서드가 동작을 나타내므로 중복을 피한다 |
+| 관계를 나타낼 때는 네스팅을 사용한다 | `GET /users/123/articles` | `GET /articles?userId=123` | 리소스 간의 관계를 명확히 표현한다 |
+| 상태 코드를 적절히 사용한다 | `201 Created, 400 Bad Request` | 항상 200 OK 사용 | HTTP 상태 코드로 요청 결과를 명확히 전달한다 |
+| 응답에 적절한 헤더를 포함한다 | `Content-Type: application/json` | 헤더 없이 응답 | 클라이언트에게 응답 형식 정보를 제공한다 |
+| 에러 응답의 일관된 구조를 유지한다 | `{"error": "Invalid token", "code": "AUTH001"}` | 비일관적인 에러 형식 | 클라이언트가 에러를 쉽게 처리할 수 있게 한다 |
+| 페이지네이션 정보를 제공한다 | `GET /articles?page=2&per_page=100` | 페이지 정보 없는 대량 데이터 응답 | 대량의 데이터를 효율적으로 처리할 수 있게 한다 |
+
+## API 명세서
+- <a href="http://tokpik.co.kr/swagger-ui/index.html#/">Swagger</a>
+- <a href="">Postman<a/>
+
