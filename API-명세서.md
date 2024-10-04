@@ -16,6 +16,6 @@
 | 페이지네이션 정보를 제공한다 | `GET /articles?page=2&per_page=100` | 페이지 정보 없는 대량 데이터 응답 | 대량의 데이터를 효율적으로 처리할 수 있게 한다 |
 
 ## API 명세서
-- <a href="http://tokpik.co.kr/swagger-ui/index.html#/">Swagger</a>
-- <a href="">Postman<a/>
+- <a href="https://api.tokpik.co.kr/swagger-ui/index.html#/">Swagger</a>
+- <a href="https://blue-comet-764200.postman.co/workspace/New-Team-Workspace~27c1770e-9b8f-4ba7-96c1-9ea10a09d2e1/collection/25262128-993e85e1-42ab-4c30-b1e1-67a4c5de4b9c?action=share&creator=25262128&active-environment=25262128-7bb37ed5-1923-4772-8be5-9d6696d4abae">Postman<a/>
 
