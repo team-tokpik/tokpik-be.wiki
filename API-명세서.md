@@ -1,4 +1,30 @@
-## API 명세서
+## API 명세
+### 인가를 위한 Authorization 헤더
+```
+Autorization: Bearer {access_token}
+```
+- 인가가 필요한 API에 요청 시 `Authorization` request header 필수
+- access token(JWT)를 통해 인가 수행, Bearer 토큰 형식
+
+### 공통 예외 응답 포맷
+```json
+{
+    "message": "사용자가 존재하지 않음"
+}
+```
+- 비즈니스 로직상 예외 - 예외 상황 메시지 제공
+```json
+{
+    "message": {
+        "birth": "생년월일은 필수값",
+	"gender": "성별은 필수값"
+    }
+}
+```
+- 요청값 예외 : `문제의 요청 필드명 : 예외 메시지`와 같은 `Map` 형태로 제공
+
+
+### 명세서
 - <a href="https://api.tokpik.co.kr/swagger-ui/index.html#/">Swagger</a>
 - <a href="https://documenter.getpostman.com/view/25262128/2sAXxMfYrm#d30966b1-ef2c-4576-8263-5e0d61439b1c">Postman<a/>
 
