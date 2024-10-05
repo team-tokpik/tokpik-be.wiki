@@ -1,7 +1,7 @@
 <h1> 💬 Tokpik</h1>
 <ul>
 <li><a href="https://github.com/team-tokpik/tokpik-be/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0"> ✅ 기술 스택 선택 이유</a></li>
-<li><a href=""> 🌴 Commit & Branch Convention</a></li>
+<li><a href="https://github.com/team-tokpik/tokpik-be/wiki/Commit-&-Branch-Convention"> 🌴 Commit & Branch Convention</a></li>
 <li><a href=""> 👨🏻‍💻 Code Convention</a></li>
 <li><a href="https://github.com/team-tokpik/tokpik-be/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C"> 📜 API 명세서</a></li>
 <li><a href=""> 📚 DB 설계</a></li>
