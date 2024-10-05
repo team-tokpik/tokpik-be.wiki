@@ -1,6 +1,6 @@
 ## API 명세서
 - <a href="https://api.tokpik.co.kr/swagger-ui/index.html#/">Swagger</a>
-- <a href="https://blue-comet-764200.postman.co/workspace/New-Team-Workspace~27c1770e-9b8f-4ba7-96c1-9ea10a09d2e1/collection/25262128-993e85e1-42ab-4c30-b1e1-67a4c5de4b9c?action=share&creator=25262128&active-environment=25262128-7bb37ed5-1923-4772-8be5-9d6696d4abae">Postman<a/>
+- <a href="https://documenter.getpostman.com/view/25262128/2sAXxMfYrm#d30966b1-ef2c-4576-8263-5e0d61439b1c">Postman<a/>
 
 ## RETS API Design Rule
 ### URL은 `/`로 끝나지 않게 한다.
