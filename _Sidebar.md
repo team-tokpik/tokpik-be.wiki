@@ -4,6 +4,6 @@
 <li><a href="https://github.com/team-tokpik/tokpik-be/wiki/Commit-&-Branch-Convention"> 🌴 Commit & Branch Convention</a></li>
 <li><a href="https://github.com/team-tokpik/tokpik-be/wiki/Code-Convention"> 👨🏻‍💻 Code Convention</a></li>
 <li><a href="https://github.com/team-tokpik/tokpik-be/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C"> 📜 API 명세서</a></li>
-<li><a href="https://github.com/team-tokpik/tokpik-be/wiki/DB-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EC%9D%B8%ED%94%84%EB%9D%BC"> 📚 DB 설계(ERD & Index)</a></li>
+<li><a href="https://github.com/team-tokpik/tokpik-be/wiki/DB-%EC%84%A4%EA%B3%84(ERD-&-Index)"> 📚 DB 설계(ERD & Index)</a></li>
 <li><a href=""> ♾️ 인프라 및 CI/CD</a></li>
 </ul>
